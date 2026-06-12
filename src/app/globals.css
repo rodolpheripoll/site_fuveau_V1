@@ -1,26 +1,57 @@
 @import "tailwindcss";
 
+/* POP - Design System */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Bleu roi - identité principale */
+  --bleu-roi: #1b3a8a;
+  --bleu-roi-light: #2d4a9e;
+  --bleu-roi-dark: #0f2a6b;
+
+  /* Tons chauds artisanaux */
+  --creme: #fdf8f3;
+  --beige: #f5efe6;
+  --sable: #e8ded2;
+  --lin: #ddd4c8;
+
+  /* Brun pain / caramel */
+  --brun-pain: #8b6b3c;
+  --caramel: #a67c52;
+  --dore: #c4a053;
+
+  /* Neutres */
+  --anthracite: #2c2c2c;
+  --anthracite-doux: #4a4a4a;
+  --blanc: #ffffff;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-bleu-roi: var(--bleu-roi);
+  --color-bleu-roi-light: var(--bleu-roi-light);
+  --color-creme: var(--creme);
+  --color-beige: var(--beige);
+  --color-sable: var(--sable);
+  --color-brun-pain: var(--brun-pain);
+  --color-dore: var(--dore);
+  --color-anthracite: var(--anthracite);
+  --font-display: var(--font-cormorant);
+  --font-body: var(--font-source-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--creme);
+  color: var(--anthracite);
+  font-family: var(--font-source-sans), system-ui, sans-serif;
+}
+
+/* Typography */
+.font-display {
+  font-family: var(--font-cormorant), Georgia, serif;
 }
